@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Country Match Intelligence AI Agent for Study Abroad Agencies | Nexabroad</title>
+    <meta name="description" content="Give prospective students deterministic, risk-aware study destination recommendations across 17 countries. Built for education agencies, counsellors, and universities. Try the live AI agent.">
+    <link rel="canonical" href="https://nexabroad.com/country-match">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nexabroad Country Match Intelligence AI Agent">
+    <meta property="og:description" content="B2B study-abroad destination advisory AI combining deterministic eligibility & financial checks with grounded AI synthesis across 17 countries.">
+    <meta property="og:url" content="https://nexabroad.com/country-match">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Nexabroad Country Match Intelligence Agent",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://nexabroad.com/country-match",
+      "provider": {
+        "@type": "Organization",
+        "name": "Nexabroad",
+        "url": "https://nexabroad.com"
+      },
+      "description": "AI-powered international education decision intelligence for study-abroad agencies, counsellors, and universities. Evaluates 17 destinations with deterministic scoring, financial gap analysis, separated academic vs. visa readiness, and live what-if scenario modeling."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is Nexabroad Country Match different from a generic AI chatbot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Country Match computes eligibility, tuition and living funding gaps, and 0-100 suitability scores using deterministic, auditable rules and verified country datasets. AI only interprets those grounded results and never fabricates visa rules, fees, or job guarantees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it separate academic eligibility from visa financial readiness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every assessment evaluates academic compatibility separately from visa proof-of-funds and refusal risk, and separates legal post-study work permissions from market employment prospects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we pair Country Match with Nexabroad's Lead and Booking AI Agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Agencies capture and book leads with the Lead & Booking AI Agent, then qualify them with Country Match Intelligence to hand counsellors an 11-section decision dossier."
+          }
+        }
+      ]
+    }
+    </script>
+    <style>
+        :root {
+            --navy: #10233f;
+            --ink: #172b49;
+            --muted: #5b6e85;
+            --blue: #1677c8;
+            --blue-dark: #0d5ea6;
+            --sky: #eaf5ff;
+            --line: #dbe7f3;
+            --page: #f5f8fc;
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--page); color: var(--ink); line-height: 1.6; }
+        a { color: inherit; }
+        .shell { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+        .hero { padding: 64px 0; background: radial-gradient(circle at 82% 10%, #dff1ff 0, rgba(223,241,255,0) 42%), linear-gradient(180deg, #fff 0%, var(--page) 100%); }
+        .hero-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 36px; align-items: start; }
+        .eyebrow { color: var(--blue); font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+        h1, h2, h3 { color: var(--navy); letter-spacing: -.03em; line-height: 1.1; margin: 0; }
+        h1 { font-size: clamp(2.25rem, 4.4vw, 3.55rem); margin-top: 12px; }
+        h2 { font-size: clamp(1.8rem, 3.2vw, 2.55rem); }
+        .lead { margin: 18px 0 0; color: var(--muted); font-size: 1.08rem; }
+        .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 11px; border: 1px solid var(--line); background: #fff; color: var(--navy); font-weight: 750; font-size: .92rem; text-decoration: none; }
+        .btn-primary { background: var(--blue); border-color: var(--blue); color: #fff; box-shadow: 0 10px 20px rgba(22,119,200,.22); }
+        .btn-primary:hover { background: var(--blue-dark); }
+        .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+        .pill { padding: 6px 11px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-size: .8rem; font-weight: 650; color: #445a73; }
+        .section { padding: 68px 0; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+        .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+        .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px; box-shadow: 0 10px 26px rgba(16,35,63,.045); }
+        .card p { margin: 8px 0 0; color: var(--muted); font-size: .95rem; }
+        .faq-item { border-bottom: 1px solid var(--line); padding: 16px 0; }
+        .faq-item:last-child { border-bottom: 0; }
+        .suite-banner { padding: 34px; border-radius: 22px; background: linear-gradient(125deg, #10233f 0%, #173a69 100%); color: #fff; display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; align-items: center; }
+        .suite-banner h2, .suite-banner p { color: #fff; }
+        .suite-banner p { opacity: .88; margin-top: 10px; }
+        @media (max-width: 960px) { .hero-grid, .grid-3, .grid-2, .suite-banner { grid-template-columns: 1fr; } }
+    </style>
+    <link rel="stylesheet" href="https://nexabroad.com/widget.css" />
+</head>
+<body>
+<main>
+    <section class="hero">
+        <div class="shell hero-grid">
+            <div>
+                <div class="eyebrow">Nexabroad AI Agent Suite · For Agencies &amp; Universities</div>
+                <h1>Country Match Intelligence AI Agent</h1>
+                <p class="lead">Let prospective students test realistic study-abroad destinations before your first counselling call. Built on deterministic eligibility &amp; financial rules plus grounded AI synthesis across 17 countries.</p>
+                <div class="cta-row">
+                    <a class="btn btn-primary" href="https://countrymatch.nexabroad.com/report.php?demo=stem_masters" target="_blank" rel="noopener">Explore Full 11-Module Report →</a>
+                    <a class="btn" href="https://countrymatch.nexabroad.com/multi-country-form.php" target="_blank" rel="noopener">Try Student Intake Flow</a>
+                </div>
+                <div class="pill-row">
+                    <span class="pill">17 Supported Destinations</span>
+                    <span class="pill">Academic vs. Visa Separated</span>
+                    <span class="pill">What-If Budget Simulator</span>
+                    <span class="pill">Embeds Alongside Lead &amp; Booking AI</span>
+                </div>
+            </div>
+
+            <div>
+                <!-- Live embedded Country Match Sandbox hosted on countrymatch.nexabroad.com -->
+                <div id="nexabroad-country-match"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="shell">
+            <div class="eyebrow">Built for High-Trust Conversion</div>
+            <h2>Turn unvetted inquiries into qualified, financially realistic counselling sessions.</h2>
+            <div class="grid-3">
+                <article class="card">
+                    <h3>Zero-Hallucination Scoring</h3>
+                    <p>Tuition, living expenses, visa fees, and eligibility tiers are computed deterministically—never guessed by an unconstrained LLM.</p>
+                </article>
+                <article class="card">
+                    <h3>11-Section Advisory Dossier</h3>
+                    <p>Generates a structured profile, funding gap report, academic vs. visa risk audit, 4-country comparison, and phased roadmap.</p>
+                </article>
+                <article class="card">
+                    <h3>Interactive What-If Modeling</h3>
+                    <p>Students and counsellors test budget or language-score changes live without overwriting saved assessment records.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+        <div class="shell">
+            <div class="suite-banner">
+                <div>
+                    <div class="eyebrow" style="color:#8cd0ff;">Connected Nexabroad Workflow</div>
+                    <h2>Pair Lead &amp; Booking AI with Country Match Intelligence.</h2>
+                    <p>Engage prospects instantly with Nexabroad's Lead &amp; Booking AI Agent, qualify their study destination fit with Country Match, and route high-intent students straight to your counsellors.</p>
+                    <div class="cta-row">
+                        <a class="btn btn-primary" href="#contact">Subscribe / Book a Live Demo</a>
+                    </div>
+                </div>
+                <div class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff;">
+                    <strong style="display:block;margin-bottom:8px;">Embed on Any Agency Site</strong>
+                    <code style="display:block;font-size:.82rem;line-height:1.5;color:#dbeafe;word-break:break-word;">&lt;div id="nexabroad-country-match"&gt;&lt;/div&gt;<br>&lt;script src="https://countrymatch.nexabroad.com/embed.js" defer&gt;&lt;/script&gt;</code>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+        <div class="shell">
+            <div class="eyebrow">Frequently Asked Questions</div>
+            <h2>Technical &amp; Product Details</h2>
+            <div class="card" style="margin-top:20px;">
+                <div class="faq-item">
+                    <strong>How is Country Match different from a generic AI chatbot?</strong>
+                    <p>Scores, funding gaps, and eligibility checks use deterministic rules and source-dated country data; AI only explains verified results.</p>
+                </div>
+                <div class="faq-item">
+                    <strong>Does it guarantee admission, visas, or jobs?</strong>
+                    <p>No. It clearly separates academic eligibility from visa readiness and separates legal work permissions from employment prospects.</p>
+                </div>
+                <div class="faq-item">
+                    <strong>Can students edit answers or simulate scenarios safely?</strong>
+                    <p>Yes. What-If budget, priority, and language simulations run separately without overwriting saved assessment answers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<script src="https://countrymatch.nexabroad.com/embed.js" defer></script>
+<script src="https://nexabroad.com/widget.js" defer></script>
+</body>
+</html>
